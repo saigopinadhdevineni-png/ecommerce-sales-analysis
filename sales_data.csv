@@ -1,0 +1,10 @@
+order_id,order_date,product,category,quantity,revenue,cost
+1001,2025-01-05,Laptop,Electronics,1,1200,900
+1002,2025-01-07,Headphones,Electronics,2,200,120
+1003,2025-01-10,Mouse,Electronics,3,90,45
+1004,2025-02-02,Shoes,Fashion,1,150,90
+1005,2025-02-05,T-Shirt,Fashion,2,80,40
+1006,2025-02-10,Jacket,Fashion,1,200,140
+1007,2025-03-01,Blender,Home,1,130,85
+1008,2025-03-05,Toaster,Home,1,90,60
+1009,2025-03-12,Chair,Home,2,300,220
